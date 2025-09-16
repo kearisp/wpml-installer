@@ -1,3 +1,6 @@
+# misc
+/.idea
+
 composer.phar
 /vendor/
 
