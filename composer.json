@@ -1,0 +1,33 @@
+{
+    "name": "kearisp/wpml-installer",
+    "version": "0.0.1",
+    "type": "composer-plugin",
+    "description": "Installer for WPML plugins",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Kris Papercut",
+            "email": "krispcut@gmail.com"
+        }
+    ],
+    "keywords": [
+        "wordpress",
+        "wpml"
+    ],
+    "autoload": {
+        "psr-4": {
+            "kearisp\\WpmlInstaller\\": "src/"
+        }
+    },
+    "extra": {
+        "class": "kearisp\\WpmlInstaller\\Composer\\WpmlInstallerPlugin",
+        "plugin-modifies-downloads": true
+    },
+    "scripts": {},
+    "require": {
+        "composer-plugin-api": "^2.0"
+    },
+    "require-dev": {
+        "composer/composer": "^2.0"
+    }
+}
