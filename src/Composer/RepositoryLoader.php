@@ -8,21 +8,35 @@ use Composer\Repository\RepositoryManager;
 use Composer\Script\Event;
 
 
-final class RepositoryLoader
-{
+final class RepositoryLoader {
     protected static array $wpmlMap = [
-        'wpml/otgs-installer-plugin' => '10420399',
-        'wpml/sitepress-multilingual-cms' => '6088',
-        'wpml/wpml-string-translation' => '6092',
-        'wpml/woocommerce-multilingual' => '637370'
+        'wpml/otgs-installer-plugin'       => '10420399',
+        'wpml/acfml'                       => '1097589',
+        'wpml/buddypress-multilingual'     => '2216259',
+        'wpml/contact-form-7-multilingual' => '3156699',
+        'wpml/gravityforms-multilingual'   => '8882',
+        'wpml/sitepress-multilingual-cms'  => '6088',
+        'wpml/types'                       => '1385906',
+        'wpml/woocommerce-multilingual'    => '637370',
+        'wpml/wp-seo-multilingual'         => '3566177',
+        'wpml/wpml-all-import'             => '720221',
+        'wpml/wpml-cms-nav'                => '6096',
+        'wpml/wpml-elasticpress'           => '14007953',
+        'wpml/wpml-graphql'                => '13705251',
+        'wpml/wpml-import'                 => '14356615',
+        'wpml/wpml-mailchimp-for-wp'       => '1442229',
+        'wpml/wpml-media-translation'      => '7474',
+        'wpml/wpml-ninja-forms'            => '5342487',
+        'wpml/wpml-sticky-links'           => '6090',
+        'wpml/wpml-string-translation'     => '6092',
+        'wpml/wpml-wpforms'                => '5368995'
     ];
 
     public function __construct(
         protected readonly RepositoryManager $repositoryManager
     ) {}
 
-    protected static function loadEnv(): void
-    {
+    protected static function loadEnv(): void {
         if(!is_file('.env') || !is_readable('.env')) {
             return;
         }
@@ -36,8 +50,7 @@ final class RepositoryLoader
         }
     }
 
-    public static function load(Event $event): void
-    {
+    public static function load(Event $event): void {
         static $initialized = false;
 
         if($initialized) {
