@@ -1,6 +1,6 @@
 {
     "name": "kearisp/wpml-installer",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "type": "composer-plugin",
     "description": "Installer for WPML plugins",
     "license": "MIT",
